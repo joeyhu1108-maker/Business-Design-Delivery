@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Design Delivery"
+  short_description: "Turn a business brief into previewable design outputs"
+  default_prompt: "Use $business-design-delivery to turn this business into a previewable design output package."
